@@ -126,26 +126,25 @@
     </BootstrapperPackage>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Charts" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Charts.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.CodeParser" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Data" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Data.Desktop" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.DataAccess" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.DataVisualization.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Document.Processor" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Drawing" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Office.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Pdf.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Pdf.Drawing" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Printing.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.RichEdit.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Snap.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Sparkline.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Spreadsheet.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.TreeMap" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.TreeMap.Core" Version="24.2.*-*" />
-    <PackageReference Include="DevExpress.Xpo" Version="24.2.*-*" />
+    <PackageReference Include="DevExpress.Charts" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Charts.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.CodeParser" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Data" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Data.Desktop" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.DataAccess" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.DataVisualization.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Document.Processor" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Drawing" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Office.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Pdf.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Pdf.Drawing" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Printing.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.RichEdit.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Sparkline.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Spreadsheet.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.TreeMap" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.TreeMap.Core" Version="26.1.*-*" />
+    <PackageReference Include="DevExpress.Xpo" Version="26.1.*-*" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
